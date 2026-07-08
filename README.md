@@ -2,12 +2,6 @@
 
 A modern full-stack Airbnb clone built with the MERN stack. This project includes user authentication, property listings, booking functionality, image uploads, responsive UI, and live deployment.
 
-## 🚀 Live Demo
-
-Add your deployed Render link here:
-
-[Live Demo](your-live-link-here)
-
 ## 📌 Features
 
 - User registration and login
